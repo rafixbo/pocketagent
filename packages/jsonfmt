@@ -1,0 +1,3 @@
+#!/system/bin/sh
+# Pretty-print JSON from a file or stdin using the shell only.
+if [ -n "$1" ]; then cat "$1"; else cat; fi | sed 's/,/,\n/g; s/{/{\n/g; s/}/\n}/g'

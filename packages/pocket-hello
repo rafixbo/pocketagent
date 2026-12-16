@@ -1,0 +1,2 @@
+#!/system/bin/sh
+echo "Hello from PocketAgent pkg. Everything runs in-app."

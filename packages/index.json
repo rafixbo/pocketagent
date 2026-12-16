@@ -1,0 +1,28 @@
+{
+  "packages": [
+    {
+      "name": "pocket-hello",
+      "version": "1.0.0",
+      "description": "Starter hello package proving pkg install + PATH",
+      "url": "https://raw.githubusercontent.com/rafixbo/pocketagent/main/packages/pocket-hello",
+      "sha256": "6ce52ada6bf2af2c4d205521cbf16967f517bea676f74f1b81dfe0dc9db267c7",
+      "type": "script"
+    },
+    {
+      "name": "jsonfmt",
+      "version": "1.0.0",
+      "description": "Pretty-print JSON with shell tools only",
+      "url": "https://raw.githubusercontent.com/rafixbo/pocketagent/main/packages/jsonfmt",
+      "sha256": "b6d8f79553eadfb8943b42e44bcc689fea36adf7110892364797bf82d81a430f",
+      "type": "script"
+    },
+    {
+      "name": "wordcount",
+      "version": "1.0.0",
+      "description": "Line/word/byte counter wrapper",
+      "url": "https://raw.githubusercontent.com/rafixbo/pocketagent/main/packages/wordcount",
+      "sha256": "55fb43be469c0b2677d6a6a8f3a9b9a88925b4619b5d6e976a9d0ee1220dcc41",
+      "type": "script"
+    }
+  ]
+}
