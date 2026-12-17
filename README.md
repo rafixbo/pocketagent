@@ -54,6 +54,9 @@ adaptive Android icon in `android/app/src/main/res/`.
 ## Install
 
 1. Download the APK from [Releases](https://github.com/rafixbo/pocketagent/releases).
+   Note: release APKs are currently **debug-signed** (no release keystore yet),
+   so a future build may not install over this one — uninstall first if Android
+   refuses the update, and export your settings before doing so.
 2. Allow "install unknown apps" for your browser/file manager.
 3. Open PocketAgent → **Settings → Add provider** → pick a preset or
    **Custom OpenAI-compatible API** → paste your key → **Test connection**.
